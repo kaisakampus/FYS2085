@@ -25,7 +25,7 @@ contains
             if (mod(n, 2_8) == 0) then
                 n = n/2_8
             else
-                n = 3*n_8 +1_8
+                n = 3*n +1
             end if
 
             ! add to the count
