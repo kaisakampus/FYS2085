@@ -1,0 +1,23 @@
+Problem 1b. Output:
+ sin(0.5) is  0.479425550    
+ sin(0.5) expansion at m=2 gives  0.479427069    
+ sin(0.5) expansion at m=4 gives  0.479425520
+
+Problem 2. Output where n is on the left and x on the right:
+           4           3
+           5           5
+           6           9
+           7          17
+           8          31
+           9          57
+          10         105
+          11         193
+          12         355
+          13         653
+          14        1201
+          15        2209
+          16        4063
+          17        7473
+          18       13745
+          19       25281
+          20       46499
