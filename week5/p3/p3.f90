@@ -11,7 +11,7 @@ contains
     ! update: i need to use kind to avoid infinite loop!!!
     ! kind 4 does not work well either for the last input value so 8 it is
         integer(8), intent(in) :: n_i
-        integer :: n
+        integer(8) :: n
 
         ! input used as function variable
         n = n_i
