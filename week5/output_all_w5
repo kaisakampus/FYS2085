@@ -21,3 +21,9 @@ Problem 2. Output where n is on the left and x on the right:
           18       13745
           19       25281
           20       46499
+
+Problem 3. Output:
+ n_0= 10, 27, 827467313 gives the following iteration counts:
+           6
+         111
+         309
