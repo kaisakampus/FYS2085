@@ -127,7 +127,7 @@ contains
    print *, "Step:", a, "  Time:", a*dt
    print *, "Frames saved to file:", nsaved
    print *, "Sun:", x(:,1)
-   print *, "Jupiter:", x(:,2)
+   print *, "Earth:", x(:,2)
   end subroutine printdata
 
 end program trajectory
