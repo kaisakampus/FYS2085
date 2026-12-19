@@ -8,4 +8,4 @@ Run these commands in the terminal to get the output file:
 gfortran source.f90 -o source
 ./source
 Run the python code to plot the computed data stored in the output file:
-python source.py
+python3 source.py
