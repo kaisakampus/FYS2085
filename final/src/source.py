@@ -37,7 +37,8 @@ for i in range(len(time)):
     # jupiter is the one that moves so i+1 keeps the previous data point and adds new one to the trajectory
     plt.plot(jupiter[:i+1, 0], jupiter[:i+1, 1], "-", color="black", alpha=0.5)
     plt.plot(sun[i, 0], sun[i, 1], "o", color="yellow", markersize=10, label="Sun")
-    #plt.plot(jupiter[i, 0], jupiter[i, 1], "o", color="tab:orange", label="Jupiter")
+    # the planet on its trajectory
+    plt.plot(jupiter[i, 0], jupiter[i, 1], "o", color="pink", label="Jupiter")
     # AI addition
     plt.xlim(-lim, lim)
     plt.ylim(-lim, lim)
