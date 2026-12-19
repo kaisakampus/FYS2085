@@ -1,10 +1,23 @@
-The foulder run/ should include input.dat and output.dat. The final plot is saved as a movie file.
+The foulder run/ should include input.dat and output.dat. The final plots are saved as movie files to the same folder.
 
 Input.dat content:
-The numbers are made up because I could not find the initial conditions in the instructions file. The initial conditions are formatted on one line only:
+The input file should contain the initial conditions for one system at a time, so the line needs to be replaced with another whenever necessary:
+Sun and Jupiter (dt=0.01):
+0 0 1 0 0 5.2 0 0.00095511 0 0.43874
+Sun and Earth (dt=0.001):
+0 0 1 0 0 1 0 3.003e-6 0 1.0000015
+Earth and Moon (dt=0.0001):
+0 0 3.003e-6 0 0 0.002570 0 3.69e-8 0 0.03440
+The initial conditions used in the code at first were computed with the help of AI, and later I checked them again by hand using NASA information (the table in the report), and as expected there are small differences that just like rounding, add to the error. This is what I got by hand:
+Sun and Jupiter: 0 0 1 0 0 5.20336301 0 0.00095460169 0 0.4385964656
+Sun and Earth:   0 0 1 0 0 1.00000011 0 3.0035204e-06 0 1.000001447
+Earth and Moon:  0 0 3.0035204e-06 0 0 0.0025695531 0 3.6944277e-08 0 0.03439863321
+The aim of this project is not to challenge physics but rather test the coding skill, so I will not be redoing the runs and the analysis.
+
+The initial conditions are formatted on one line only:
 x1 y1 m1 vx1 vy1 x2 y2 m2 vx2 vy2
 z and vz are deliberately left out because this problem will be treated as 2D and I do not intend to make this more challenging than necessary. The 2 bodies of the Solar System will be observed in planar settings and also visualized as such. The units for these variables are the following:
-The positions are in AU, 1=1AU. The masses are in solar masses, so when Sun is 1, Jupiter should be about 1/1047. In my thesis I used G=1, which makes the time unit to be 1/2pi years (58 days), and this will be implemented for the sake of simplicity in calculations.
+The positions are in AU. The masses are in solar masses, so when Sun is 1, Jupiter should be about 1/1047. In my thesis I used G=1, which makes the time unit to be 1/2pi years (about 58 days), and this will be implemented for the sake of simplicity in calculations.
 
 The output.dat content:
 The data stored in the output file will be used to plot both objects in 2D space (and their trajectories over time).
@@ -13,4 +26,4 @@ step time
 x1 y1 z1
 x2 y2 z2
 
-sunjupiter.mp4 is a motion figure that shows the changing trajectory in 2D of the Sun and Jupiter over time.
+system.mp4 are a motion figures that show the changing trajectory in 2D of the Sun and Jupiter over time.

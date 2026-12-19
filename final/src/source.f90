@@ -11,12 +11,9 @@ program trajectory
   ! other variables brought up as we go
   real(rk):: mass(n), x(2,n), v(2,n), a(2,n), anew(2,n), dt, mtot, G
 
-   ! the input file: instructions tell me to use given(?) Jupiter and Sun initial conditions but I cannot find them anywhere so I made them up myself.
+   ! the input file: instructions tell me to use given Jupiter and Sun initial conditions.
    ! Since the Solar System is planar, I will do it simplified 2D.
-   ! the format in the input file looks like this:
-   ! Jupiter and Sun initial conditions: [(x,y,m,vx,vy,x,y,m,vx,vy)]
-   ! I have exactly this one line there:
-   ! 0 0 1 0 0 1 0 0.00095511 0.3471168881 0.5327249454
+   ! the format in the input file looks like this: [(x,y,m,vx,vy,x,y,m,vx,vy)]
   
   ! declare x and v
   x=0.0_rk
@@ -26,7 +23,7 @@ program trajectory
   read(10,*) x(1,1), x(2,1), mass(1), v(1,1), v(2,1), x(1,2), x(2,2), mass(2), v(1,2), v(2,2)
   close(10)
 
-! this is my preference to have these declarations in the main file
+! this is my preference to have these values in the main file
 ! timestep dt
    dt=0.0001_rk
    ! steps is m in the instructions
