@@ -44,8 +44,8 @@ for i in range(len(time)):
     plt.ylim(-lim, lim)
     # axes equal length
     plt.gca().set_aspect("equal")
-    # time in 1/1pi and then in the brackets converted into years
-    plt.title(f"t = {time[i]:.1f}  ({time[i]/(2*np.pi):.2f} years)")
+    # time in 1/2pi and then in the brackets converted into years
+    plt.title(f"t = {time[i]:.1f} 1/2pi  ({time[i]/(2*np.pi):.2f} years)")
     plt.xlabel("x")
     plt.ylabel("y")
     plt.legend()
