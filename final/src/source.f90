@@ -28,7 +28,7 @@ program trajectory
 
 ! this is my preference to have these declarations in the main file
 ! timestep dt
-   dt=0.006_rk
+   dt=0.008_rk
    ! steps is m in the instructions
    ! the data should be stored every k steps
    k=200
