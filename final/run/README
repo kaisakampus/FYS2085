@@ -1,4 +1,4 @@
-The foulder run/ should include input.dat and output.dat.
+The foulder run/ should include input.dat and output.dat. The final plot is saved as a movie file.
 
 Input.dat content:
 The numbers are made up because I could not find the initial conditions in the instructions file. The initial conditions are formatted on one line only:
@@ -12,3 +12,5 @@ Every 1000 steps the computations are stored on 3 lines as follows:
 step time
 x1 y1 z1
 x2 y2 z2
+
+sunjupiter.mp4 is a motion figure that shows the changing trajectory in 2D of the Sun and Jupiter over time.
