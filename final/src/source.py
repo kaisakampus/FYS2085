@@ -36,7 +36,7 @@ def draw(i):
     # AI addition
     plt.xlim(-lim, lim)
     plt.ylim(-lim, lim)
-    
+
     # axes equal length
     plt.gca().set_aspect("equal")
     # time in 1/2pi and then in the brackets converted into years
@@ -49,6 +49,6 @@ def draw(i):
 
 # this is AI input so that I can save the moving figure because my previous version did not have that option
 anim = FuncAnimation(fig, draw, frames=len(time), interval=100)
-anim.save("sunjupiter.mp4", writer="ffmpeg", fps=10)
+anim.save("../run/sunjupiter.mp4", writer="ffmpeg", fps=10)
 
 plt.show()
