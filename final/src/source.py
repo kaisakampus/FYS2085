@@ -50,7 +50,7 @@ for i in range(len(time)):
     plt.ylabel("y")
     plt.legend()
     # keeps each frame for 0.05 seconds
-    plt.pause(0.05)
+    plt.pause(0.1)
 plt.show()
 
 # optional: save it as a gif (needs pillow installed)
