@@ -27,22 +27,27 @@ plt.xlabel("x")
 plt.ylabel("y")
 plt.legend()
 '''
-lim = 1.1 * np.max(np.abs(jupiter[:, :2]))
+#lim = 1.1 * np.max(np.abs(jupiter[:, :2]))
 plt.figure()
+# looping through each frame
 for i in range(len(time)):
+    # once the loop is done, the simulation will restart
     plt.clf()
-    plt.plot(jupiter[:i+1, 0], jupiter[:i+1, 1], "-", color="tab:orange", alpha=0.5)
-    plt.plot(sun[i, 0], sun[i, 1], "o", color="gold", markersize=10, label="Sun")
-    plt.plot(jupiter[i, 0], jupiter[i, 1], "o", color="tab:orange", label="Jupiter")
-    plt.xlim(-lim, lim)
-    plt.ylim(-lim, lim)
+    # jupiter is the one that moves so i+1 keeps the previous data point and adds new one to the trajectory
+    plt.plot(jupiter[:i+1, 0], jupiter[:i+1, 1], "-", color="black", alpha=0.5)
+    plt.plot(sun[i, 0], sun[i, 1], "o", color="yellow", markersize=10, label="Sun")
+    #plt.plot(jupiter[i, 0], jupiter[i, 1], "o", color="tab:orange", label="Jupiter")
+    #plt.xlim(-lim, lim)
+    #plt.ylim(-lim, lim)
+    # axes equal length
     plt.gca().set_aspect("equal")
+    # time in 1/1pi and then in the brackets converted into years
     plt.title(f"t = {time[i]:.1f}  ({time[i]/(2*np.pi):.2f} years)")
     plt.xlabel("x")
     plt.ylabel("y")
-    plt.legend(loc="upper right")
+    plt.legend()
+    # keeps each frame for 0.05 seconds
     plt.pause(0.05)
-
 plt.show()
 
 # optional: save it as a gif (needs pillow installed)
