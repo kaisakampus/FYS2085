@@ -30,9 +30,9 @@ def draw(i):
     plt.clf()
     # jupiter is the one that moves so i+1 keeps the previous data point and adds new one to the trajectory
     plt.plot(jupiter[:i+1, 0], jupiter[:i+1, 1], "-", color="black", alpha=0.5)
-    plt.plot(sun[i, 0], sun[i, 1], "o", color="yellow", markersize=10, label="Sun")
+    plt.plot(sun[i, 0], sun[i, 1], "o", color="yellow", markersize=10, label="Earth")
     # the planet on its trajectory
-    plt.plot(jupiter[i, 0], jupiter[i, 1], "o", color="pink", label="Earth")
+    plt.plot(jupiter[i, 0], jupiter[i, 1], "o", color="pink", label="Moon")
     # AI addition
     plt.xlim(-lim, lim)
     plt.ylim(-lim, lim)
@@ -49,6 +49,6 @@ def draw(i):
 
 # this is AI input so that I can save the moving figure because my previous version did not have that option
 anim = FuncAnimation(fig, draw, frames=len(time), interval=100)
-anim.save("../run/sunearth.mp4", writer="ffmpeg", fps=10)
+anim.save("../run/earthmoon.mp4", writer="ffmpeg", fps=10)
 
 plt.show()
