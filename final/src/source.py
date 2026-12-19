@@ -32,7 +32,7 @@ def draw(i):
     plt.plot(jupiter[:i+1, 0], jupiter[:i+1, 1], "-", color="black", alpha=0.5)
     plt.plot(sun[i, 0], sun[i, 1], "o", color="yellow", markersize=10, label="Sun")
     # the planet on its trajectory
-    plt.plot(jupiter[i, 0], jupiter[i, 1], "o", color="pink", label="Jupiter")
+    plt.plot(jupiter[i, 0], jupiter[i, 1], "o", color="pink", label="Earth")
     # AI addition
     plt.xlim(-lim, lim)
     plt.ylim(-lim, lim)
@@ -49,6 +49,6 @@ def draw(i):
 
 # this is AI input so that I can save the moving figure because my previous version did not have that option
 anim = FuncAnimation(fig, draw, frames=len(time), interval=100)
-anim.save("../run/sunjupiter.mp4", writer="ffmpeg", fps=10)
+anim.save("../run/sunearth.mp4", writer="ffmpeg", fps=10)
 
 plt.show()
