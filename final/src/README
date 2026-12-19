@@ -2,7 +2,7 @@ This foulder should include the main code in Fortran and the plotting code in Py
 The Fortran file:
 Necessary variables are determined, with the main ones being both object's initial velocity (v), position (x), mass (m), the number of timesteps (nsteps), number of objects (n), k number of steps after which data is stored, m number fo steps after which data is printed. CoM is used to correct their position, and at each step a new acceleration determines the new velocities and positions for each object. At every k number of steps the data of the current step is stored, and after every m number fo steps computed data for that current step is printed. The code will run through 10000 steps.
 The Python file:
-The output file is opened and the numbers are split, the positions of objects is used to plot their trajectory in 2D space.
+The output file is opened and the numbers are split, the positions of objects is used to plot their trajectory in 2D space since z=0.
 
 Run these commands in the terminal to get the output file:
 gfortran source.f90 -o source
