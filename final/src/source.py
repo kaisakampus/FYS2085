@@ -38,4 +38,34 @@ plt.title("d from CoM over time")
 plt.xlabel("time")
 plt.ylabel("|r|")
 plt.legend()
+
+from matplotlib.animation import FuncAnimation
+
+fig, ax = plt.subplots()
+ax.set_aspect("equal")
+lim = 1.1 * np.max(np.abs(jupiter[:, :2]))
+ax.set_xlim(-lim, lim)
+ax.set_ylim(-lim, lim)
+ax.set_xlabel("x")
+ax.set_ylabel("y")
+ax.set_title("Jupiter and Sun")
+
+sun_dot, = ax.plot([], [], "o", color="gold", markersize=10, label="Sun")
+jup_dot, = ax.plot([], [], "o", color="tab:orange", label="Jupiter")
+trail, = ax.plot([], [], "-", color="tab:orange", alpha=0.5)
+clock = ax.text(0.02, 0.95, "", transform=ax.transAxes)
+ax.legend(loc="upper right")
+
+def update(i):
+    sun_dot.set_data([sun[i, 0]], [sun[i, 1]])
+    jup_dot.set_data([jupiter[i, 0]], [jupiter[i, 1]])
+    trail.set_data(jupiter[:i+1, 0], jupiter[:i+1, 1])
+    clock.set_text(f"t = {time[i]:.1f}  ({time[i]/(2*np.pi):.2f} years)")
+    return sun_dot, jup_dot, trail, clock
+
+anim = FuncAnimation(fig, update, frames=len(time), interval=60, blit=True)
+
+# optional: save it as a gif (needs pillow installed)
+# anim.save("orbit.gif", writer="pillow", fps=15)
+
 plt.show()
