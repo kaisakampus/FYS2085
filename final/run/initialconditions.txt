@@ -3,7 +3,7 @@ in the intructions file nor elsewhere in Moodle. I asked these conditions to mim
 so that a similar period of each configuration would be produced.
 Sun and Jupiter (dt=0.01):
 0 0 1 0 0 5.2 0 0.00095511 0 0.43874
-Sun and Earth (dt=0.005):
+Sun and Earth (dt=0.001):
 0 0 1 0 0 1 0 3.003e-6 0 1.0000015
 Earth and Moon (dt=0.0005):
 0 0 3.003e-6 0 0 0.002570 0 3.69e-8 0 0.03440
